@@ -1,6 +1,6 @@
 /**
  * IOWN Market Data Fetcher — GitHub Actions version (v2)
- * Finnhub: 52 holdings quotes + company news + market news
+ * Finnhub: 51 holdings quotes + company news + market news
  * FMP: Indices, VIX, Gold, Oil, BTC, Sectors + Economic Calendar
  * Output: latest.txt (same format as "Copy for Commentary")
  * Safeguards: market-hours block, AAPL canary check, fetch timestamp
@@ -21,8 +21,8 @@ if (!FH_KEY || !FMP_KEY) {
 const now = new Date();
 console.log(`Fetching at UTC ${now.getUTCHours()}:${String(now.getUTCMinutes()).padStart(2,'0')}`);
 
-const DIV = ['ABT','ADI','ATO','ADP','CAT','CEG','CHD','CL','DGX','FAST','GD','GPC','LRCX','LMT','NEE','NTR','NWG','ORI','PCAR','QCOM','SPGI','SSNC','STLD','SYK','TEL'];
-const GRW = ['AMD','AEM','ATAT','CVX','CNX','CRDO','FCX','FTNT','HRMY','HOOD','HUT','KEYS','MARA','MRVL','NOW','NVDA','NXPI','OKE','PGY','SOFI','SYF','TOL','TSM','VST','YMM'];
+const DIV = ['ABT','ADI','ADP','ATO','AVGO','CAT','CEG','CL','DGX','FAST','GD','GPC','LMT','LRCX','NTR','NWG','ORI','QCOM','SPGI','SSNC','STLD','SYK','TEL','WM','YOU'];
+const GRW = ['AEM','AMD','ATAT','CNX','CRDO','CVX','FCX','FTNT','GNRC','HOOD','HRMY','HUT','KEYS','MRVL','NOW','NXPI','OKE','PGY','SOFI','SYF','TSM','VRT','VST','YMM'];
 const DIG = ['IBIT','ETHA'];
 const ALL = [...DIV, ...GRW, ...DIG];
 
